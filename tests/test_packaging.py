@@ -93,7 +93,7 @@ class PackagingTests(unittest.TestCase):
             external = root / "config.ini"
             external.write_text("[ai]\napi_key=external", encoding="utf-8")
             with patch("sys.frozen", True, create=True), patch("sys.executable", str(root / "AI_CRM.exe")), patch("sys._MEIPASS", str(root / "extracted"), create=True):
-                self.assertEqual(application_config_path(), external)
+                self.assertTrue(application_config_path().samefile(external))
                 self.assertEqual(resource_path("logo.png"), root / "extracted" / "resources" / "logo.png")
 
     def test_database_directory_independent_of_bundle(self):

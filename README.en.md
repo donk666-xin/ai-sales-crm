@@ -39,4 +39,4 @@ This release candidate uses [GPL-3.0-only](LICENSE), in line with the GPL distri
 
 ## Grok integration plan
 
-AI Sales CRM already supports configurable OpenAI-compatible Chat Completions providers. Grok is a next integration target, not a tested provider in this release. The first tests will use synthetic conversations to check structured output and whether English reply drafts preserve source facts. Operators will still review and send replies themselves. [Grok API documentation](https://docs.grok.com/developers/rest-api-reference/inference/chat-completions).
+AI Sales CRM already supports configurable OpenAI-compatible Chat Completions providers. Grok is the first provider planned for integration testing. The existing OpenAI-compatible provider settings are the starting point; this release has not made a live Grok API call. With synthetic sales conversations, the first checks will cover JSON validation, factual consistency in English reply drafts, and clear handling of API errors. Operators will still review and send replies themselves. [Grok API documentation](https://docs.grok.com/developers/rest-api-reference/inference/chat-completions).

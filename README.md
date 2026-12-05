@@ -48,4 +48,4 @@ $env:QT_QPA_PLATFORM = 'offscreen'
 
 ## Grok 接入计划
 
-项目已支持配置 OpenAI 兼容的 Chat Completions 服务。Grok 是下一步计划，当前版本尚未实际调用；计划用合成对话检查结构化输出和英文回复草稿是否保留原始事实，回复仍由人工审核发送。 [Grok API documentation](https://docs.grok.com/developers/rest-api-reference/inference/chat-completions).
+项目已支持配置 OpenAI 兼容的 Chat Completions 服务。Grok 是首个计划验证的服务，可从现有 OpenAI 兼容配置接入，但当前版本尚未实际调用。首轮用合成对话检查 JSON 校验、英文回复是否保留原始事实，以及错误提示是否清楚，回复仍由人工审核发送。 [Grok API documentation](https://docs.grok.com/developers/rest-api-reference/inference/chat-completions).
